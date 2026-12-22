@@ -1,0 +1,23 @@
+# Core ML & Embeddings
+torch>=2.1.0
+transformers>=4.36.0
+sentence-transformers>=2.2.2
+InstructorEmbedding>=1.0.1
+
+# Vector Database
+faiss-cpu>=1.7.4
+
+# Data Processing & Utilities
+numpy>=1.24.0
+scipy>=1.10.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+huggingface-hub>=0.20.0
+tqdm>=4.66.0
+
+# API & Web Service
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Web Crawling
+scrapy>=2.11.0
